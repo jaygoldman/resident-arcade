@@ -1,0 +1,3 @@
+# Resident build artifacts
+*.min.lua
+.DS_Store
